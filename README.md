@@ -15,7 +15,7 @@ Participants will learn a concept, apply it in a small practical challenge, and 
 
 This track is designed to be **beginner friendly**, but also valuable for participants who already have some programming experience.
 
----
+
 
 ## Technologies
 
